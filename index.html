@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Taller Andén | Servicios y turnos</title>
+<link rel="stylesheet" href="estilos.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<header class="header"><div class="shell top">
+<a class="brand" href="#inicio">Taller <span>Andén</span></a>
+<nav aria-label="Navegación principal"><a href="#inicio">Inicio</a><a href="#servicios">Servicios</a><a href="#turnos">Turnos</a></nav>
+</div></header>
+<main id="inicio">
+<section class="hero" aria-labelledby="presentacion"><div class="shell hero-grid">
+<div class="intro"><p class="eyebrow">MECÁNICA INTEGRAL · ROSARIO</p>
+<h1 id="presentacion">Tu auto, a punto.</h1>
+<p>Conocé los servicios del taller y prepará tu solicitud de turno con el motivo y el día que te queden mejor.</p>
+<a class="button" href="#servicios">Ver servicios</a></div>
+<img src="taller.jpg" alt="Mecánico trabajando junto a un auto en un taller" width="1200" height="800" fetchpriority="high">
+</div></section>
+<section class="shell section" id="servicios" aria-labelledby="titulo-servicios">
+<h2 id="titulo-servicios">Servicios del taller</h2>
+<div class="filters" role="group" aria-label="Filtrar por categoría">
+<button type="button" data-filter="todos" aria-pressed="true">Todos</button>
+<button type="button" data-filter="mantenimiento" aria-pressed="false">Mantenimiento</button>
+<button type="button" data-filter="diagnostico" aria-pressed="false">Diagnóstico</button>
+</div>
+<p id="resultados" class="muted" role="status">3 servicios disponibles</p>
+<div class="cards">
+<article data-category="mantenimiento"><p class="eyebrow">MANTENIMIENTO</p><h3>Cambio de aceite</h3><p>Recambio de aceite y filtro, con control visual de niveles.</p><p class="muted">Duración orientativa · 45 min</p><button class="pick" data-service="Cambio de aceite" type="button">Elegir cambio de aceite</button></article>
+<article data-category="mantenimiento"><p class="eyebrow">MANTENIMIENTO</p><h3>Revisión de frenos</h3><p>Inspección del desgaste y revisión del nivel de líquido.</p><p class="muted">Duración orientativa · 60 min</p><button class="pick" data-service="Revisión de frenos" type="button">Elegir revisión de frenos</button></article>
+<article data-category="diagnostico"><p class="eyebrow">DIAGNÓSTICO</p><h3>Escaneo electrónico</h3><p>Lectura de códigos de falla y orientación sobre los próximos pasos.</p><p class="muted">Duración orientativa · 30 min</p><button class="pick" data-service="Escaneo electrónico" type="button">Elegir escaneo electrónico</button></article>
+</div></section>
+<section class="booking" id="turnos" aria-labelledby="titulo-turnos"><div class="shell section booking-grid">
+<div><p class="eyebrow">TURNOS</p><h2 id="titulo-turnos">Prepará tu solicitud</h2>
+<p>Atención de lunes a viernes, de 9 a 17 h.</p>
+<p id="aviso" class="muted">Simulación escolar. Los datos se usan en esta pantalla y se borran al recargar. No se envían al taller.</p></div>
+<div><form id="solicitud" aria-describedby="aviso">
+<label for="servicio">Servicio</label><select id="servicio" required><option value="">Elegí un servicio</option><option>Cambio de aceite</option><option>Revisión de frenos</option><option>Escaneo electrónico</option></select>
+<label for="dia">Día preferido</label><input id="dia" type="date" required>
+<label for="franja">Franja horaria</label><select id="franja" required><option value="">Elegí una franja</option><option>Mañana (9 a 13 h)</option><option>Tarde (13 a 17 h)</option></select>
+<button class="button" type="submit">Ver resumen</button>
+</form>
+<section id="resumen" tabindex="-1" hidden aria-labelledby="titulo-resumen"><h3 id="titulo-resumen">Resumen de la solicitud</h3><p id="detalle"></p><button id="editar" type="button">Editar solicitud</button></section>
+</div></div></section>
+</main>
+<footer class="shell footer"><strong>Taller Andén</strong><span>Cliente ficticio · PipoTech · TP N.º 5</span></footer>
+</body>
+</html>
